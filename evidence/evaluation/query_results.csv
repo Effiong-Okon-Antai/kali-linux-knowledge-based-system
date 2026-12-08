@@ -1,0 +1,57 @@
+task,level,matches,tools,consistent,mean_ms,min_ms,max_ms
+AnalyzeArtifacts,All levels,1,Autopsy,True,5.014,4.848,5.35
+AnalyzeArtifacts,Advanced,0,,True,6.543,4.784,13.191
+AnalyzeArtifacts,Beginner,1,Autopsy,True,4.923,4.815,5.08
+AnalyzeArtifacts,Intermediate,0,,True,4.848,4.713,5.063
+AnalyzeFirmware,All levels,1,Binwalk,True,4.935,4.81,5.099
+AnalyzeFirmware,Advanced,1,Binwalk,True,4.823,4.742,4.969
+AnalyzeFirmware,Beginner,0,,True,4.835,4.716,5.01
+AnalyzeFirmware,Intermediate,0,,True,4.831,4.754,5.006
+AnalyzeMemory,All levels,1,Volatility,True,4.914,4.773,5.131
+AnalyzeMemory,Advanced,1,Volatility,True,4.9,4.821,5.052
+AnalyzeMemory,Beginner,0,,True,4.934,4.828,5.077
+AnalyzeMemory,Intermediate,0,,True,4.833,4.761,5.035
+AnalyzeTraffic,All levels,3,Ettercap; Tcpdump; Wireshark,True,5.171,5.002,5.437
+AnalyzeTraffic,Advanced,2,Ettercap; Tcpdump,True,5.115,5.04,5.327
+AnalyzeTraffic,Beginner,1,Wireshark,True,5.093,5.004,5.339
+AnalyzeTraffic,Intermediate,0,,True,5.063,4.994,5.298
+CrackPassWord,All levels,3,Hashcat; Hydra; JohnTheRipper,True,5.127,4.993,5.325
+CrackPassWord,Advanced,3,Hashcat; Hydra; JohnTheRipper,True,5.135,5.04,5.391
+CrackPassWord,Beginner,0,,True,5.061,4.969,5.299
+CrackPassWord,Intermediate,0,,True,5.128,4.993,5.27
+ExploitVulneraability,All levels,5,Armitage; BurpSuite; Metasploit; OWASPZAP; sqlmap,True,5.356,5.237,5.657
+ExploitVulneraability,Advanced,3,Armitage; Metasploit; sqlmap,True,5.37,5.252,5.615
+ExploitVulneraability,Beginner,0,,True,5.226,5.147,5.432
+ExploitVulneraability,Intermediate,2,BurpSuite; OWASPZAP,True,5.296,5.208,5.504
+find live hosts,All levels,2,Netdiscover; Unicornscan,True,5.068,4.867,5.362
+find live hosts,Advanced,2,Netdiscover; Unicornscan,True,5.005,4.918,5.093
+find live hosts,Beginner,0,,True,4.912,4.838,5.145
+find live hosts,Intermediate,0,,True,4.903,4.8,5.121
+FindExploits,All levels,1,Searchsploit,True,4.854,4.771,5.04
+FindExploits,Advanced,1,Searchsploit,True,4.849,4.778,5.043
+FindExploits,Beginner,0,,True,4.849,4.708,5.165
+FindExploits,Intermediate,0,,True,4.829,4.743,5.108
+GeneratePayload,All levels,1,MSFVenom,True,4.855,4.764,5.07
+GeneratePayload,Advanced,1,MSFVenom,True,4.892,4.799,5.121
+GeneratePayload,Beginner,0,,True,4.916,4.718,5.166
+GeneratePayload,Intermediate,0,,True,4.827,4.718,5.172
+PerformMITMAttack,All levels,1,MITMf,True,4.868,4.79,5.117
+PerformMITMAttack,Advanced,1,MITMf,True,4.843,4.781,5.051
+PerformMITMAttack,Beginner,0,,True,4.832,4.698,5.03
+PerformMITMAttack,Intermediate,0,,True,4.805,4.728,5.077
+PortScanner,All levels,2,Nmap; Zenmap,True,4.976,4.91,5.116
+PortScanner,Advanced,1,Nmap,True,4.945,4.845,5.129
+PortScanner,Beginner,1,Zenmap,True,4.978,4.881,5.303
+PortScanner,Intermediate,0,,True,4.913,4.848,5.11
+ReportFindingTools,All levels,2,Dradis; MagicTree,True,4.949,4.863,5.115
+ReportFindingTools,Advanced,0,,True,4.918,4.855,5.079
+ReportFindingTools,Beginner,2,Dradis; MagicTree,True,7.119,4.841,15.982
+ReportFindingTools,Intermediate,0,,True,4.929,4.806,5.111
+ScanVulnerabilities,All levels,3,Lynis; Nikto; OpenVAS,True,5.112,4.99,5.317
+ScanVulnerabilities,Advanced,3,Lynis; Nikto; OpenVAS,True,5.049,4.974,5.253
+ScanVulnerabilities,Beginner,0,,True,5.044,4.904,5.255
+ScanVulnerabilities,Intermediate,0,,True,5.003,4.93,5.19
+TestWiFiSecurity,All levels,5,Aircracking; Airmonng; Kismet; Reaver; Wifite,True,5.386,5.273,5.46
+TestWiFiSecurity,Advanced,4,Aircracking; Airmonng; Reaver; Wifite,True,5.436,5.298,5.663
+TestWiFiSecurity,Beginner,0,,True,5.241,5.147,5.434
+TestWiFiSecurity,Intermediate,1,Kismet,True,5.31,5.166,5.493
