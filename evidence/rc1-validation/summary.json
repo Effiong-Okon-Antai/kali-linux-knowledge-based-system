@@ -1,0 +1,20 @@
+{
+  "tasks": 14,
+  "skill_levels": 3,
+  "task_linked_tools": 31,
+  "filtered_combinations": 42,
+  "total_query_cases": 56,
+  "consistent_cases": 56,
+  "empty_filtered_cases": 22,
+  "mean_query_ms": 16.027,
+  "min_query_ms": 6.21,
+  "max_query_ms": 137.497,
+  "repeats_per_case": 5,
+  "missing_descriptions": 0,
+  "no_next_tool": 27,
+  "python": "3.12.16",
+  "rdflib": "7.5.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "ontology_sha256": "6315c5466e27ef19ffdd4543c02b064fbbb7bf244f80b07b7cf6587a164fed71",
+  "limitation": "Consistency against stored graph only. Empty results and absent next-tool links are not necessarily defects. Timings are local warmed query measurements, not web latency."
+}

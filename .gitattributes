@@ -1,0 +1,7 @@
+# Preserve validated files byte-for-byte
+*.owl -text
+*.py -text
+*.ttl -text
+*.rq -text
+*.csv -text
+requirements*.txt -text

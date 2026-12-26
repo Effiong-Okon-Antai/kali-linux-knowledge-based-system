@@ -1,0 +1,34 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix kali: <http://www.semanticweb.org/milli/ontologies/2025/6/KaliLinuxTools#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+kali:ToolShape a sh:NodeShape ;
+    sh:targetSubjectsOf kali:isUsedFor ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path kali:hasDescription ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ; sh:minLength 12 ] ;
+    sh:property [ sh:path kali:hasCommand ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[A-Za-z0-9_.-]+$" ] ;
+    sh:property [ sh:path kali:requiresSkillLevel ; sh:minCount 1 ; sh:maxCount 1 ; sh:in (kali:Beginner kali:Intermediate kali:Advanced) ] ;
+    sh:property [ sh:path kali:belongsToCategory ; sh:minCount 1 ; sh:class kali:Category ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path kali:isUsedFor ; sh:minCount 1 ; sh:class kali:Task ; sh:nodeKind sh:IRI ] ;
+    sh:property [ sh:path kali:riskLevel ; sh:minCount 1 ; sh:maxCount 1 ; sh:in ("Low" "Medium" "High") ] ;
+    sh:property [ sh:path kali:preferredPhase ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path kali:hasEthicalNote ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path kali:hasLegalNote ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:property [ sh:path kali:isFollowedBy ; sh:class kali:Tool ] ;
+    sh:property [ sh:path kali:SuggestedToolChain ; sh:class kali:Tool ] ;
+    sh:property [ sh:path kali:isRelatedTo ; sh:class kali:Tool ] ;
+    sh:sparql [ sh:message "No self-referential sequencing links." ; sh:select """
+       PREFIX kali: <http://www.semanticweb.org/milli/ontologies/2025/6/KaliLinuxTools#>
+       SELECT $this WHERE { $this kali:isFollowedBy $this }
+    """ ] .
+
+kali:TaskShape a sh:NodeShape ;
+    sh:targetObjectsOf kali:isUsedFor ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:class kali:Task .
+kali:CategoryShape a sh:NodeShape ;
+    sh:targetObjectsOf kali:belongsToCategory ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ; sh:minLength 1 ] ;
+    sh:class kali:Category .

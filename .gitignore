@@ -1,0 +1,7 @@
+
+# Python temporary and local files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

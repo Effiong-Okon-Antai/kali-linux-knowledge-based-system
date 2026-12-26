@@ -1,3 +1,7 @@
+> **Evidence index:** The original research screenshots are preserved below. [Archived rc1 build results](rc1-validation/README.md) are separate from [rc2 validation](../docs/RC2_VALIDATION_REPORT.md). [Original RC2 Linux build results](rc2-pre-attribution-validation/README.md) are archived separately. Owner Windows screenshots and exports are retained separately by the owner; this package does not claim to include them.
+
+> **Historical evidence (pre-v0.3.0).** Results, screenshots and claims below describe earlier versions. For the review candidate, see [v0.3.0 validation report](../docs/V030_VALIDATION_REPORT.md). Historical evidence is not a fresh validation result.
+
 
 # Research Validation Evidence
 
@@ -41,9 +45,9 @@ The original MSc research was completed in 2025. Additional semantic reasoning a
 
 ### Validation Screenshot
 
-![Password-Cracking Validation](password_cracking_verified.png)
+![Password-Cracking Validation](password_cracking_verified.webp)
 
-[Open Password-Cracking Screenshot](password_cracking_verified.png)
+[Open Password-Cracking Screenshot](password_cracking_verified.webp)
 
 ---
 
@@ -65,9 +69,9 @@ The original MSc research was completed in 2025. Additional semantic reasoning a
 
 ### Validation Screenshot
 
-![Skill-Level Filtering Validation](skill_level_filtering_verified.png)
+![Skill-Level Filtering Validation](skill_level_filtering_verified.webp)
 
-[Open Skill-Level Screenshot](skill_level_filtering_verified.png)
+[Open Skill-Level Screenshot](skill_level_filtering_verified.webp)
 
 ---
 
@@ -96,9 +100,9 @@ The original MSc research was completed in 2025. Additional semantic reasoning a
 
 ### Validation Screenshot
 
-![Suggested Tools Validation](suggested_tools_verified.png)
+![Suggested Tools Validation](suggested_tools_verified.webp)
 
-[Open Suggested-Tools Screenshot](suggested_tools_verified.png)
+[Open Suggested-Tools Screenshot](suggested_tools_verified.webp)
 
 ---
 
@@ -123,9 +127,9 @@ The original MSc research was completed in 2025. Additional semantic reasoning a
 
 ### Validation Screenshot
 
-![Tool Sequencing Validation](tool_sequencing_verified.png)
+![Tool Sequencing Validation](tool_sequencing_verified.webp)
 
-[Open Tool-Sequencing Screenshot](tool_sequencing_verified.png)
+[Open Tool-Sequencing Screenshot](tool_sequencing_verified.webp)
 
 These relationships are represented in the ontology and are not independently validated as optimal operational workflows.
 
@@ -163,9 +167,9 @@ The reachability query also identifies the indirect connection from Nikto to Lyn
 
 ### Validation Screenshot
 
-![Tool Reachability Validation](tool_reachability_verified.png)
+![Tool Reachability Validation](tool_reachability_verified.webp)
 
-[Open Tool-Reachability Screenshot](tool_reachability_verified.png)
+[Open Tool-Reachability Screenshot](tool_reachability_verified.webp)
 
 ---
 
@@ -194,9 +198,9 @@ The inferred axiom count represents the rule engine's reported output, not the n
 
 ### Validation Screenshot
 
-![SWRL Drools Validation](swrl_drools_validation.png)
+![SWRL Drools Validation](swrl_drools_validation.webp)
 
-[Open SWRL Drools Screenshot](swrl_drools_validation.png)
+[Open SWRL Drools Screenshot](swrl_drools_validation.webp)
 
 ---
 
@@ -223,8 +227,8 @@ The tool-sequencing and reachability results reflect relationships defined withi
 
 - [Return to Main Research README](../README.md)
 - [View SPARQL Query Documentation](../queries/README.md)
-- [View Original Research Ontology](../kali_linux_tool_recommendation_ontology.owl)
-- [View 2026 Inferred Ontology](../kali_linux_tool_recommendation_inferred.owl)
+- Original source ontology: preserved in the v0.2.0 baseline, not the candidate root.
+- Original inferred ontology: preserved in the v0.2.0 baseline.
 
 ---
 

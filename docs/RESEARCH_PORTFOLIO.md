@@ -1,3 +1,5 @@
+> **Historical evidence (pre-v0.3.0).** Results, screenshots and claims below describe earlier versions. For the review candidate, see [v0.3.0 validation report](V030_VALIDATION_REPORT.md). Historical evidence is not a fresh validation result.
+
 
 # Cybersecurity Research Portfolio
 

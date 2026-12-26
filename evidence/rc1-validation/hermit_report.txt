@@ -1,0 +1,5 @@
+HermiT OWL consistency/classification run: completed without reported inconsistency.
+type: 155 stored / 155 reasoner-derived; 0 differences.
+isFollowedBy: 4 stored / 4 reasoner-derived; 0 differences.
+SuggestedToolChain: 4 stored / 4 reasoner-derived; 0 differences.
+isRelatedTo: 6 stored / 6 reasoner-derived; 0 differences.

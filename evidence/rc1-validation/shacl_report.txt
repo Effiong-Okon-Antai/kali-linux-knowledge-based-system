@@ -1,0 +1,7 @@
+kali_linux_tool_recommendation_ontology.owl: PASS
+Validation Report
+Conforms: True
+
+kali_linux_tool_recommendation_inferred.owl: PASS
+Validation Report
+Conforms: True

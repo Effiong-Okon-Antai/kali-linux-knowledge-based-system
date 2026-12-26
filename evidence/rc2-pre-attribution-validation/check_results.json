@@ -1,0 +1,17 @@
+{
+  "release": "0.3.0-rc2",
+  "ontology_sha256": "fdfe9a2fc376446af548a7b9f2d359bc15b097132f26d26ccf569ee6984673c7",
+  "source_ontology_sha256": "050484293553c249fc4a17f50bf0f06dc5c87e3c78f3cbc23d6264f5a1141bbd",
+  "candidate_sha256": "36a101e37f37b32a66515975244d36109ff961f6b484b4d34f5e35e04620b021",
+  "generated_at": "2026-12-26T21:05:48.577032+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "shacl_passed": true,
+  "tests_run": 29,
+  "tests_passed": 29,
+  "tests_skipped": 0,
+  "tests_success": true,
+  "evaluation_passed": true,
+  "inputs_unchanged": true,
+  "all_passed": true
+}

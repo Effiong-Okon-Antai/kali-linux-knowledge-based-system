@@ -1,0 +1,17 @@
+source,target,relationship,rationale,review_status
+Tcpdump,Wireshark,isFollowedBy,Review an already-authorised packet capture graphically; no live capture required.,Provisional; practitioner review pending
+Lynis,Dradis,isFollowedBy,Document and organise completed host-audit findings for an authorised report.,Provisional; practitioner review pending
+OpenVAS,Dradis,isFollowedBy,Document already obtained vulnerability assessment findings; no automatic integration assumed.,Provisional; practitioner review pending
+Autopsy,Dradis,isFollowedBy,Document summarised forensic findings; preserve evidentiary originals and access controls.,Provisional; practitioner review pending
+Nmap,Zenmap,isRelatedTo,Zenmap is a graphical interface for Nmap; no required order.,Provisional; practitioner review pending
+Dradis,MagicTree,isRelatedTo,Both are reporting and collaboration records; MagicTree is historical.,Provisional; practitioner review pending
+Tcpdump,Wireshark,isRelatedTo,Both concern packet capture or analysis; association is not a required workflow.,Provisional; practitioner review pending
+Volatility,Dradis,isFollowedBy,Record summaries of completed memory-forensics findings; retain original evidence separately and restrict access.,Provisional; practitioner review pending
+Nikto,Dradis,isFollowedBy,Document reviewed findings from a completed authorised assessment; verify observations before reporting.,Provisional; practitioner review pending
+Binwalk,Dradis,isFollowedBy,Record reviewed firmware-analysis observations in a report; do not upload proprietary firmware or sensitive data.,Provisional; practitioner review pending
+Wireshark,Dradis,isFollowedBy,Document reviewed observations from existing authorised captures; redact sensitive content and preserve evidence.,Provisional; practitioner review pending
+Volatility,Autopsy,isRelatedTo,Complementary forensic disciplines: memory and file-system evidence; not interchangeable or sequential.,Provisional; practitioner review pending
+Armitage,Metasploit,isRelatedTo,Interface-to-framework association in the historical research catalogue; no execution sequence.,Provisional; practitioner review pending
+MSFVenom,Metasploit,isRelatedTo,Component-to-framework association only; no operational workflow or execution instructions.,Provisional; practitioner review pending
+MITMf,Ettercap,isRelatedTo,Historical functional association in network interception assessment; not a recommendation to use the archived framework.,Provisional; practitioner review pending
+Hashcat,JohnTheRipper,isRelatedTo,Both classified as offline password recovery and auditing utilities; no required sequence.,Provisional; practitioner review pending

@@ -1,0 +1,8 @@
+source,target,relationship,rationale,review_status
+Tcpdump,Wireshark,isFollowedBy,Review an already-authorised packet capture graphically; no live capture required.,Provisional; practitioner review pending
+Lynis,Dradis,isFollowedBy,Document and organise completed host-audit findings for an authorised report.,Provisional; practitioner review pending
+OpenVAS,Dradis,isFollowedBy,Document already obtained vulnerability assessment findings; no automatic integration assumed.,Provisional; practitioner review pending
+Autopsy,Dradis,isFollowedBy,Document summarised forensic findings; preserve evidentiary originals and access controls.,Provisional; practitioner review pending
+Nmap,Zenmap,isRelatedTo,Related function or interface; not a required sequence,Provisional; practitioner review pending
+Dradis,MagicTree,isRelatedTo,Related function or interface; not a required sequence,Provisional; practitioner review pending
+Tcpdump,Wireshark,isRelatedTo,Related function or interface; not a required sequence,Provisional; practitioner review pending
