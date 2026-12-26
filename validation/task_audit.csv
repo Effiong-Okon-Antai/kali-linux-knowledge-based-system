@@ -1,0 +1,15 @@
+task_id,label,mapped_tool_count,review_status
+AnalyzeArtifacts,Analyse Digital Artefacts,1,Provisional; practitioner review pending
+AnalyzeFirmware,Analyse Firmware,1,Provisional; practitioner review pending
+AnalyzeMemory,Analyse Memory,1,Provisional; practitioner review pending
+AnalyzeTraffic,Analyse Network Traffic,3,Provisional; practitioner review pending
+CrackPassWord,Crack Password,3,Provisional; practitioner review pending
+ExploitVulneraability,Exploit Vulnerability,3,Provisional; practitioner review pending
+FiindExploits,Research Known Vulnerabilities,1,Provisional; practitioner review pending
+GeneratePayload,Generate Payload,1,Provisional; practitioner review pending
+PerformMITMAttack,Assess Network Interception,1,Provisional; practitioner review pending
+PortScanner,Scan Ports,3,Provisional; practitioner review pending
+ReportFindingTools,Report Findings,2,Provisional; practitioner review pending
+ScanNetwork,Discover Network Hosts,1,Provisional; practitioner review pending
+ScanVulnerabilities,Scan Vulnerabilities,5,Provisional; practitioner review pending
+TestWiFiSecurity,Assess Wireless Security,5,Provisional; practitioner review pending

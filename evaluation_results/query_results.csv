@@ -1,0 +1,57 @@
+task,level,matches,tools,consistent,mean_ms,min_ms,max_ms
+Analyse Digital Artefacts,All levels,1,Autopsy,True,4.904,4.231,5.737
+Analyse Digital Artefacts,Advanced,0,,True,6.14,4.101,12.215
+Analyse Digital Artefacts,Beginner,1,Autopsy,True,4.792,4.051,5.841
+Analyse Digital Artefacts,Intermediate,0,,True,4.601,3.974,6.017
+Analyse Firmware,All levels,1,Binwalk,True,4.606,4.024,6.036
+Analyse Firmware,Advanced,0,,True,4.716,3.963,5.993
+Analyse Firmware,Beginner,0,,True,4.713,4.526,4.981
+Analyse Firmware,Intermediate,1,Binwalk,True,5.475,4.656,7.839
+Analyse Memory,All levels,1,Volatility,True,4.821,4.517,5.142
+Analyse Memory,Advanced,1,Volatility,True,4.773,4.563,4.934
+Analyse Memory,Beginner,0,,True,5.138,4.314,6.513
+Analyse Memory,Intermediate,0,,True,4.951,4.123,6.148
+Analyse Network Traffic,All levels,3,Ettercap; tcpdump; Wireshark,True,4.746,4.465,5.147
+Analyse Network Traffic,Advanced,1,Ettercap,True,4.795,4.428,5.461
+Analyse Network Traffic,Beginner,1,Wireshark,True,5.093,4.365,6.006
+Analyse Network Traffic,Intermediate,1,tcpdump,True,4.718,4.296,5.346
+Assess Network Interception,All levels,1,MITMf,True,4.651,4.096,5.891
+Assess Network Interception,Advanced,1,MITMf,True,4.667,4.219,5.443
+Assess Network Interception,Beginner,0,,True,4.595,3.972,5.434
+Assess Network Interception,Intermediate,0,,True,4.606,4.249,5.421
+Assess Wireless Security,All levels,5,Aircrack-ng; Airmon-ng; Kismet; Reaver; Wifite,True,4.897,4.42,5.816
+Assess Wireless Security,Advanced,3,Aircrack-ng; Reaver; Wifite,True,4.955,4.585,5.998
+Assess Wireless Security,Beginner,0,,True,5.902,5.314,6.436
+Assess Wireless Security,Intermediate,2,Airmon-ng; Kismet,True,8.821,5.08,18.301
+Crack Password,All levels,3,Hashcat; Hydra; John the Ripper,True,5.358,4.669,6.534
+Crack Password,Advanced,2,Hashcat; Hydra,True,5.245,4.823,5.58
+Crack Password,Beginner,0,,True,6.004,4.501,7.667
+Crack Password,Intermediate,1,John the Ripper,True,5.476,4.783,6.244
+Discover Network Hosts,All levels,1,Netdiscover,True,4.551,4.116,5.463
+Discover Network Hosts,Advanced,0,,True,4.757,4.045,5.745
+Discover Network Hosts,Beginner,1,Netdiscover,True,4.453,4.024,5.771
+Discover Network Hosts,Intermediate,0,,True,4.51,4.003,5.192
+Exploit Vulnerability,All levels,3,Armitage; Metasploit Framework; sqlmap,True,4.994,4.254,5.635
+Exploit Vulnerability,Advanced,3,Armitage; Metasploit Framework; sqlmap,True,4.872,4.44,5.431
+Exploit Vulnerability,Beginner,0,,True,4.573,4.088,5.306
+Exploit Vulnerability,Intermediate,0,,True,4.563,4.104,5.062
+Generate Payload,All levels,1,MSFVenom,True,4.419,3.964,5.502
+Generate Payload,Advanced,1,MSFVenom,True,4.407,4.018,4.917
+Generate Payload,Beginner,0,,True,4.583,3.949,5.428
+Generate Payload,Intermediate,0,,True,4.482,4.013,4.986
+Report Findings,All levels,2,Dradis; MagicTree,True,4.711,4.232,5.733
+Report Findings,Advanced,0,,True,4.684,4.126,5.334
+Report Findings,Beginner,2,Dradis; MagicTree,True,4.722,4.186,6.008
+Report Findings,Intermediate,0,,True,4.5,4.188,4.822
+Research Known Vulnerabilities,All levels,1,SearchSploit,True,4.703,4.02,5.487
+Research Known Vulnerabilities,Advanced,0,,True,4.476,4.026,5.449
+Research Known Vulnerabilities,Beginner,1,SearchSploit,True,4.492,4.169,4.982
+Research Known Vulnerabilities,Intermediate,0,,True,6.712,4.261,14.576
+Scan Ports,All levels,3,Nmap; Unicornscan; Zenmap,True,4.925,4.611,5.224
+Scan Ports,Advanced,0,,True,5.159,4.455,6.092
+Scan Ports,Beginner,1,Zenmap,True,5.625,4.666,7.237
+Scan Ports,Intermediate,2,Nmap; Unicornscan,True,5.455,4.771,6.893
+Scan Vulnerabilities,All levels,5,Burp Suite; Lynis; Nikto; OpenVAS / Greenbone; ZAP (Zed Attack Proxy),True,5.347,4.638,6.384
+Scan Vulnerabilities,Advanced,1,OpenVAS / Greenbone,True,4.917,4.392,5.801
+Scan Vulnerabilities,Beginner,0,,True,4.713,4.329,5.714
+Scan Vulnerabilities,Intermediate,4,Burp Suite; Lynis; Nikto; ZAP (Zed Attack Proxy),True,4.913,4.467,5.371

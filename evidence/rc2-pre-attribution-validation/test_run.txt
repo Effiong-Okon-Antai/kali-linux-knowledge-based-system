@@ -1,0 +1,34 @@
+test_candidate_views_and_feedback_destinations (test_app.AppSmokeTests.test_candidate_views_and_feedback_destinations) ... ok
+test_other_pages (test_app.AppSmokeTests.test_other_pages) ... ok
+test_tool_finder_and_singular (test_app.AppSmokeTests.test_tool_finder_and_singular) ... ok
+test_all_tasks (test_engine.EngineTests.test_all_tasks) ... ok
+test_filters (test_engine.EngineTests.test_filters) ... ok
+test_levels (test_engine.EngineTests.test_levels) ... ok
+test_tasks (test_engine.EngineTests.test_tasks) ... ok
+test_unknown (test_engine.EngineTests.test_unknown) ... ok
+test_additional_audit_defects (test_quality.QualityTests.test_additional_audit_defects) ... ok
+test_audit_maintenance_and_skill_rationale (test_quality.QualityTests.test_audit_maintenance_and_skill_rationale) ... ok
+test_category_classification (test_quality.QualityTests.test_category_classification) ... ok
+test_data_quality (test_quality.QualityTests.test_data_quality) ... ok
+test_disjointness (test_quality.QualityTests.test_disjointness) ... ok
+test_fresh_inference (test_quality.QualityTests.test_fresh_inference) ... ok
+test_grammar (test_quality.QualityTests.test_grammar) ... ok
+test_inferred_class_gate (test_quality.QualityTests.test_inferred_class_gate) ... ok
+test_new_reporting_links_are_contextual (test_quality.QualityTests.test_new_reporting_links_are_contextual) ... ok
+test_no_duplicate_active_labels (test_quality.QualityTests.test_no_duplicate_active_labels) ... ok
+test_original_queries (test_quality.QualityTests.test_original_queries) ... ok
+test_provisional_benchmark (test_quality.QualityTests.test_provisional_benchmark) ... ok
+test_related_links_match_review_register (test_quality.QualityTests.test_related_links_match_review_register) ... ok
+test_relationships_are_reviewed_and_acyclic (test_quality.QualityTests.test_relationships_are_reviewed_and_acyclic) ... ok
+test_reported_data_defects (test_quality.QualityTests.test_reported_data_defects) ... ok
+test_skill_classification (test_quality.QualityTests.test_skill_classification) ... ok
+test_total_coverage (test_quality.QualityTests.test_total_coverage) ... ok
+test_current_result (test_release_info.ReleaseInfoTests.test_current_result) ... ok
+test_missing_or_corrupt_result (test_release_info.ReleaseInfoTests.test_missing_or_corrupt_result) ... ok
+test_stale_result_rejected (test_release_info.ReleaseInfoTests.test_stale_result_rejected) ... ok
+test_version (test_release_info.ReleaseInfoTests.test_version) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.697s
+
+OK

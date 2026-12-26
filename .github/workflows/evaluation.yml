@@ -1,39 +1,32 @@
 name: Semantic Cybersecurity Evaluation
-
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   evaluate:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-
+          python-version: '3.12'
       - name: Install dependencies
         run: python -m pip install -r requirements.txt
-
-      - name: Run automated tests
-        run: python -m unittest discover -s tests -v
-
-      - name: Run technical evaluation
-        run: python evaluate_engine.py
-
-      - name: Upload evaluation results
+      - name: Run version-bound validation and evaluation
+        run: python validation/run_checks.py
+      - name: Upload evaluation and validation results
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: ontology-evaluation-results
-          path: evaluation_results/
+          path: |
+            evaluation_results/
+            validation/check_results.json
+            validation/shacl_report.txt
+            validation/test_run.txt
+            validation/evaluation_run.txt

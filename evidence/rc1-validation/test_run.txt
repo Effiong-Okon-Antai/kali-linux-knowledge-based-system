@@ -1,0 +1,28 @@
+test_other_pages (test_app.AppSmokeTests.test_other_pages) ... 2026-12-26 19:17:10.714 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_tool_finder_and_singular (test_app.AppSmokeTests.test_tool_finder_and_singular) ... 2026-12-26 19:17:13.098 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_all_tasks (test_engine.EngineTests.test_all_tasks) ... ok
+test_filters (test_engine.EngineTests.test_filters) ... ok
+test_levels (test_engine.EngineTests.test_levels) ... ok
+test_tasks (test_engine.EngineTests.test_tasks) ... ok
+test_unknown (test_engine.EngineTests.test_unknown) ... ok
+test_additional_audit_defects (test_quality.QualityTests.test_additional_audit_defects) ... ok
+test_category_classification (test_quality.QualityTests.test_category_classification) ... ok
+test_data_quality (test_quality.QualityTests.test_data_quality) ... ok
+test_disjointness (test_quality.QualityTests.test_disjointness) ... ok
+test_fresh_inference (test_quality.QualityTests.test_fresh_inference) ... ok
+test_grammar (test_quality.QualityTests.test_grammar) ... ok
+test_inferred_class_gate (test_quality.QualityTests.test_inferred_class_gate) ... ok
+test_no_duplicate_active_labels (test_quality.QualityTests.test_no_duplicate_active_labels) ... ok
+test_original_queries (test_quality.QualityTests.test_original_queries) ... ok
+test_provisional_benchmark (test_quality.QualityTests.test_provisional_benchmark) ... ok
+test_relationships_are_reviewed_and_acyclic (test_quality.QualityTests.test_relationships_are_reviewed_and_acyclic) ... ok
+test_reported_data_defects (test_quality.QualityTests.test_reported_data_defects) ... ok
+test_skill_classification (test_quality.QualityTests.test_skill_classification) ... ok
+test_total_coverage (test_quality.QualityTests.test_total_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 6.118s
+
+OK

@@ -1,0 +1,32 @@
+tool,missing_description,missing_skill,missing_category,no_next_tool
+Aircrack-ng,False,False,False,True
+Airmon-ng,False,False,False,True
+Armitage,False,False,False,True
+Autopsy,False,False,False,False
+Binwalk,False,False,False,False
+Burp Suite,False,False,False,True
+Dradis,False,False,False,True
+Ettercap,False,False,False,True
+Hashcat,False,False,False,True
+Hydra,False,False,False,True
+John the Ripper,False,False,False,True
+Kismet,False,False,False,True
+Lynis,False,False,False,False
+MITMf,False,False,False,True
+MSFVenom,False,False,False,True
+MagicTree,False,False,False,True
+Metasploit Framework,False,False,False,True
+Netdiscover,False,False,False,True
+Nikto,False,False,False,False
+Nmap,False,False,False,True
+OpenVAS / Greenbone,False,False,False,False
+Reaver,False,False,False,True
+SearchSploit,False,False,False,True
+Unicornscan,False,False,False,True
+Volatility,False,False,False,False
+Wifite,False,False,False,True
+Wireshark,False,False,False,False
+ZAP (Zed Attack Proxy),False,False,False,True
+Zenmap,False,False,False,True
+sqlmap,False,False,False,True
+tcpdump,False,False,False,False

@@ -1,10 +1,11 @@
 """Reproducible retrieval and coverage benchmark; not expert validation."""
 import csv
-import hashlib
 import json
 import platform
 import statistics
 from pathlib import Path
+from datetime import datetime, timezone
+from release_info import provenance
 from time import perf_counter
 import rdflib
 from ontology_engine import K, load_graph, label, choices, recommend
@@ -44,7 +45,7 @@ def main():
         writer = csv.DictWriter(f, fieldnames=list(gaps[0]))
         writer.writeheader(); writer.writerows(gaps)
     filtered = [r for r in rows if r['level'] != 'All levels']
-    summary = dict(tasks=len(tasks), skill_levels=len(levels), task_linked_tools=len(tools), filtered_combinations=len(filtered), total_query_cases=len(rows), consistent_cases=sum(r['consistent'] for r in rows), empty_filtered_cases=sum(r['matches']==0 for r in filtered), mean_query_ms=round(statistics.mean(r['mean_ms'] for r in rows),3), min_query_ms=min(r['min_ms'] for r in rows), max_query_ms=max(r['max_ms'] for r in rows), repeats_per_case=repeats, missing_descriptions=sum(r['missing_description'] for r in gaps), no_next_tool=sum(r['no_next_tool'] for r in gaps), python=platform.python_version(), rdflib=rdflib.__version__, platform=platform.platform(), ontology_sha256=hashlib.sha256((root/'kali_linux_tool_recommendation_inferred.owl').read_bytes()).hexdigest(), limitation='Consistency against stored graph only. Empty results and absent next-tool links are not necessarily defects. Timings are local warmed query measurements, not web latency.')
+    summary = dict(tasks=len(tasks), skill_levels=len(levels), task_linked_tools=len(tools), filtered_combinations=len(filtered), total_query_cases=len(rows), consistent_cases=sum(r['consistent'] for r in rows), empty_filtered_cases=sum(r['matches']==0 for r in filtered), mean_query_ms=round(statistics.mean(r['mean_ms'] for r in rows),3), min_query_ms=min(r['min_ms'] for r in rows), max_query_ms=max(r['max_ms'] for r in rows), repeats_per_case=repeats, missing_descriptions=sum(r['missing_description'] for r in gaps), no_next_tool=sum(r['no_next_tool'] for r in gaps), python=platform.python_version(), rdflib=rdflib.__version__, platform=platform.platform(), generated_at=datetime.now(timezone.utc).isoformat(), missing_skill=sum(r['missing_skill'] for r in gaps), missing_category=sum(r['missing_category'] for r in gaps), tools_with_related=sum(bool(set(g.objects(t,K.isRelatedTo)) | set(g.subjects(K.isRelatedTo,t))) for t in tools), **provenance(), limitation='Consistency against stored graph only. Empty results and absent next-tool links are not necessarily defects. Timings are local warmed query measurements, not web latency.')
     (output/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
     print(json.dumps(summary,indent=2))
     if not all(r['consistent'] for r in rows):

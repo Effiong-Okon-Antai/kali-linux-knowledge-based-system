@@ -1,50 +1,26 @@
-# Semantic Cybersecurity Assistant (SCA)
+# Local setup — v0.3.0-rc2
 
-## Overview
+Extract this acknowledgement-only review copy to a new folder. Keep rc1 and the original tested rc2 separately. Do not overwrite or push the public repository.
 
-A web-based extension of my 2025 MSc Cybersecurity research at Nottingham Trent University.
+Open Command Prompt from the extracted folder (File Explorer address bar: cmd).
 
-The application uses OWL, RDFLib and SPARQL to provide ontology-based cybersecurity tool recommendations according to selected tasks and experience levels.
+    python --version
+    python -m pip install -r requirements.txt
+    python validation/run_checks.py
+    python -m streamlit run app.py
 
-## Live Application
+The check runner prints the SHACL, regression and SPARQL results and generates current dashboard reports. The original Linux reports are archived. A fresh run generates reports matching this corrected review copy and your actual local measurements. Expect both graphs to conform, 29 passing tests and 56 consistent cases out of 56 for this build. Query timings vary. A report that does not match the candidate input hashes is not displayed as current.
 
-https://semantic-cybersecurity-assistant.streamlit.app/
+Open the URL printed by Streamlit (usually http://localhost:8501). Stop the old rc1 server first with Ctrl+C if it is still running. To stop rc2, return to Command Prompt and press Ctrl+C.
 
-## Current Release
+Check Technical Evaluation, Research & Methodology, Feedback and selected tools (Autopsy, Volatility, Dradis, MITMf, Armitage). Check filtering, CSV export and mobile emulation again; verify link targets without posting a test issue. For other changes, regenerate the inferred graph first:
 
-Version 0.1.0 — 8 December 2026.
+    python validation/regenerate_inferred.py
+    python validation/run_checks.py
 
-## Local Installation
+Optional separate reasoner check (Java and owlready2 required):
 
-With Python installed, open a terminal in the repository root and run:
+    python -m pip install -r requirements-reasoner.txt
+    python validation/check_hermit.py
 
-```bash
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests
-python -m streamlit run app.py
-```
-
-## Testing and Validation
-
-- Five automated query engine tests passed.
-- Automated retrieval checks covered 42 task and skill-level combinations.
-- Five selected live functional tests passed.
-- Public Streamlit deployment completed successfully.
-
-## Technical Limitations
-
-The application uses saved ontology inferences rather than live SWRL reasoning. It does not execute cybersecurity tools.
-
-Independent validation of recommendation quality remains ongoing.
-
-## Research and Development
-
-Original MSc research: 2025.
-
-AI-assisted web application extension: December 2026.
-
-Researcher: Effiong Okon Antai.
-
-## Ethical Use
-
-This application is intended for cybersecurity education, research and authorised security assessment planning only.
+Do not deploy or merge until the maintainer approves. Current results are structural/retrieval checks, not independent expert certification.

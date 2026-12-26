@@ -1,3 +1,5 @@
+> **Historical evidence (pre-v0.3.0).** Results, screenshots and claims below describe earlier versions. For the review candidate, see [v0.3.0 validation report](V030_VALIDATION_REPORT.md). Historical evidence is not a fresh validation result.
+
 # Semantic Cybersecurity Assistant
 
 ## Technical Evaluation, Performance Benchmarking and Ontology Coverage Analysis
@@ -237,9 +239,9 @@ python evaluate_engine.py
 
 ### Supporting Evaluation Files
 
-- [Detailed query results](../evidence/evaluation/query_results.csv)
-- [Evaluation summary](../evidence/evaluation/summary.json)
-- [Ontology coverage results](../evidence/evaluation/tool_coverage.csv)
+- Historical detailed query results (not in uploaded files; consult original release).
+- Historical evaluation summary (not in uploaded files; consult original release).
+- Historical ontology coverage results (not in uploaded files; consult original release).
 - [Evaluation script](../evaluate_engine.py)
 - [Automated tests](../tests/)
 - [GitHub Actions workflow](../.github/workflows/evaluation.yml)

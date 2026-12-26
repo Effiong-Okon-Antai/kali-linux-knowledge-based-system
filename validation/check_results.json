@@ -1,0 +1,17 @@
+{
+  "release": "0.3.0-rc2",
+  "ontology_sha256": "fdfe9a2fc376446af548a7b9f2d359bc15b097132f26d26ccf569ee6984673c7",
+  "source_ontology_sha256": "050484293553c249fc4a17f50bf0f06dc5c87e3c78f3cbc23d6264f5a1141bbd",
+  "candidate_sha256": "3f28a43e1a6f3b8154d93ca6a41e7567f6e753cf9b38fa0bd33a23c61d1b6b43",
+  "generated_at": "2026-12-26T22:54:40.362819+00:00",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "shacl_passed": true,
+  "tests_run": 29,
+  "tests_passed": 29,
+  "tests_skipped": 0,
+  "tests_success": true,
+  "evaluation_passed": true,
+  "inputs_unchanged": true,
+  "all_passed": true
+}

@@ -1,0 +1,15 @@
+task_id,candidate_tool_ids,independent_review
+AnalyzeArtifacts,Autopsy,Pending
+AnalyzeFirmware,Binwalk,Pending
+AnalyzeMemory,Volatility,Pending
+AnalyzeTraffic,Ettercap;Tcpdump;Wireshark,Pending
+CrackPassWord,Hashcat;Hydra;JohnTheRipper,Pending
+ExploitVulneraability,Armitage;Metasploit;sqlmap,Pending
+FiindExploits,Searchsploit,Pending
+GeneratePayload,MSFVenom,Pending
+PerformMITMAttack,MITMf,Pending
+PortScanner,Nmap;Unicornscan;Zenmap,Pending
+ReportFindingTools,Dradis;MagicTree,Pending
+ScanNetwork,Netdiscover,Pending
+ScanVulnerabilities,BurpSuite;Lynis;Nikto;OWASPZAP;OpenVAS,Pending
+TestWiFiSecurity,Aircrackng;Airmonng;Kismet;Reaver;Wifite,Pending

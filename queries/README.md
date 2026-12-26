@@ -1,3 +1,7 @@
+> **Current rc2 counts (automated regression):** 3 password-task rows, 11 Intermediate rows, 31 suggested-tool rows, 8 direct sequence rows and 9 reachable pairs. All five query templates are unchanged from rc1. The rest of this file is historical documentation; do not substitute its original counts for rc2. See [current validation](../docs/RC2_VALIDATION_REPORT.md).
+
+> **Historical evidence (pre-v0.3.0).** Results, screenshots and claims below describe earlier versions. For the review candidate, see [v0.3.0 validation report](../docs/V030_VALIDATION_REPORT.md). Historical evidence is not a fresh validation result.
+
 
 # SPARQL Queries — Kali Linux Knowledge-Based System
 
